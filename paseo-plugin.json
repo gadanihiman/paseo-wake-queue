@@ -1,0 +1,9 @@
+{
+  "id": "wake-queue",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.19.3"
+  },
+  "name": "Wake Queue",
+  "description": "Resumes sessions stopped by a usage limit one at a time."
+}

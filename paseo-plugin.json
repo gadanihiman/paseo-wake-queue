@@ -1,6 +1,8 @@
 {
   "id": "wake-queue",
-  "media": [],
+  "media": [
+    "assets/queue.png"
+  ],
   "requirements": {
     "paseo": ">=0.19.3"
   },

@@ -2,6 +2,8 @@
 
 A [Paseo](https://paseo.sh) plugin that resumes sessions stopped by a usage limit **one at a time**, so they do not all restart at once and spend the new window in minutes.
 
+![The Wake Queue screen with sample sessions](assets/queue.png)
+
 ## Why
 
 When a subscription limit hits, every running agent stops together. Sending "continue" to all of them after the reset burns through the next window quickly, especially when some carry hundreds of thousands of tokens of context. Wake Queue spaces them out and shrinks the large ones first.
